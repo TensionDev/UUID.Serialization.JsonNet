@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFrameworks>netstandard2.0;netcoreapp3.1;net6.0;net8.0;net10.0</TargetFrameworks>
     <AssemblyName>TensionDev.UUID.Serialization.JsonNet</AssemblyName>
     <RootNamespace>TensionDev.UUID.Serialization.JsonNet</RootNamespace>
     <NuGetAuditMode>all</NuGetAuditMode>
@@ -10,7 +10,7 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
     <PackageId>TensionDev.UUID.Serialization.JsonNet</PackageId>
-    <Version>2.4.0</Version>
+    <Version>2.7.1</Version>
     <Authors>TensionDev amsga</Authors>
     <Company>TensionDev</Company>
     <Product>TensionDev.UUID.Serialization.JsonNet</Product>
@@ -37,8 +37,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <InternalsVisibleTo Include="TensionDev.UUID.Serialization.JsonNet.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
-    <PackageReference Include="TensionDev.UUID" Version="2.6.0" />
+    <PackageReference Include="TensionDev.UUID" Version="2.7.1" />
   </ItemGroup>
 
 </Project>
